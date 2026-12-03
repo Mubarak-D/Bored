@@ -1,0 +1,1 @@
+export default { build: { rollupOptions: { input: ["index.html", "jumpstart.html", "fidget.html", "mind.html", "boredom.html", "illusions.html", "quiz.html", "challenge.html", "arcade.html", "roulette.html", "doodle.html", "zoom.html", "trophies.html", "scores.html"] } } };

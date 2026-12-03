@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>og card</title>
+<link rel="stylesheet" href="/node_modules/@fontsource/permanent-marker/latin-400.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/fredoka/latin-700.css">
+<style>
+  :root { --ink: #1B1F3B; --paper: #F6F0E2; --pink: #FF4FA8; --sky: #2FC4FF; --mint: #2EE6A0; --lilac: #A98BFF; --orange: #FF7A1A; --sun: #FFD60A; }
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; background: var(--paper); color: var(--ink); font-family: "Fredoka", sans-serif; position: relative; }
+  .band { position: absolute; left: 0; right: 0; bottom: 0; height: 110px; background: var(--ink); }
+  .band::before { content: ""; position: absolute; left: 0; right: 0; top: -15px; height: 16px; background: radial-gradient(circle at 16px 16px, var(--ink) 15px, transparent 16px) 0 0 / 32px 16px repeat-x; }
+  .sticker { position: absolute; border: 4px solid var(--ink); }
+  .s1 { width: 150px; height: 150px; border-radius: 50%; background: var(--mint); right: 90px; top: 280px; }
+  .s2 { width: 100px; height: 100px; border-radius: 22%; background: var(--orange); right: 300px; top: 300px; rotate: 18deg; }
+  .s3 { width: 70px; height: 70px; border-radius: 50%; background: repeating-conic-gradient(var(--ink) 0 25%, #fff 0 50%) 50% / 26% 26%; right: 280px; top: 40px; }
+  .s4 { width: 260px; height: 64px; border-radius: 99px; background: var(--lilac); right: 480px; top: 290px; rotate: -12deg; width: 150px; height: 44px; }
+  h1 { position: absolute; left: 80px; top: 70px; font: 400 170px/1 "Permanent Marker", cursive; letter-spacing: 0; rotate: -2deg; }
+  mark { position: absolute; left: 80px; top: 250px; background: var(--pink); color: var(--ink); font: 400 150px/1 "Permanent Marker", cursive; padding: 0 28px 14px; border-radius: 14px 7px 16px 8px / 8px 16px 7px 14px; rotate: -2.5deg; box-shadow: 0 0 0 6px #fff, 6px 10px 18px rgba(27,31,59,.3); }
+  p { position: absolute; left: 80px; top: 440px; width: 1080px; font: 700 34px/1.2 "Fredoka", sans-serif; }
+  .foot { position: absolute; left: 80px; bottom: 34px; color: #fff; font: 700 32px "Fredoka", sans-serif; }
+</style></head>
+<body>
+  <i class="sticker s1"></i><i class="sticker s2"></i><i class="sticker s3"></i><i class="sticker s4"></i>
+  <h1>You're bored.</h1>
+  <mark>Good.</mark>
+  <p>Eleven rooms, a boredom quiz and a meter that drops as you play.</p>
+  <div class="band"><span class="foot">Poke. Think. Dare a friend.</span></div>
+</body></html>

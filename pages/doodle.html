@@ -1,0 +1,16 @@
+<section class="room">
+  <h1 tabindex="-1">Doodle Pad</h1>
+  <p class="sub reveal">Get a random prompt, then draw it. Nobody is judging, there is no wrong answer.</p>
+  <div class="panel reveal">
+    <p class="prompt" id="d-prompt" aria-live="polite"></p>
+    <canvas id="pad" role="img" aria-label="Drawing canvas. Use a mouse or finger to draw."></canvas>
+    <div class="btnrow">
+      <span class="swatches" id="d-colors" role="group" aria-label="Colors"></span>
+      <label class="slide">Brush <input type="range" id="d-size" min="2" max="24" value="6"></label>
+    </div>
+    <div class="btnrow">
+      <button class="btn ghost" id="d-new">New prompt</button><button class="btn ghost" id="d-clear">Clear</button>
+      <button class="btn ghost" id="d-save">Save picture</button><button class="btn" id="d-done">I am done</button>
+    </div>
+  </div>
+</section>

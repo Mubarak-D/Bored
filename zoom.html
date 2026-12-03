@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Zoom | BORED?</title>
+<meta name="description" content="There is no bottom. Go and check.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Zoom | BORED?">
+<meta property="og:description" content="There is no bottom. Go and check.">
+<meta property="og:site_name" content="BORED?">
+<meta property="og:image" content="https://mubarak-d.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="You're bored. Good. Eleven rooms, a boredom quiz and a meter that drops as you play.">
+<link rel="canonical" href="https://mubarak-d.github.io/zoom.html">
+<meta property="og:url" content="https://mubarak-d.github.io/zoom.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mubarak-d.github.io/og.png">
+<meta name="theme-color" content="#F6F0E2">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body data-ns="zoom">
+<a class="skip" href="#main">Skip to content</a>
+<noscript><p style="padding:5rem 1rem 0;text-align:center;font:700 1.2rem system-ui">BORED? needs JavaScript to play. Please turn it on, or read the text on each page.</p></noscript>
+<header class="hud">
+  <a class="logo" href="/" id="logo">BORED?</a>
+  <div class="meter" role="group" aria-label="Boredom meter. Play to lower it, idle and it creeps back up." title="Play to lower it. Idle and it creeps back up."><span>Boredom</span><b id="mv">100</b><i><u id="mbar"></u></i></div>
+  <button class="menu-btn snd" id="snd" aria-pressed="true">Sound</button>
+  <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Rooms</button>
+</header>
+<nav class="menu" id="menu" aria-label="Rooms" hidden><a href="/jumpstart.html" data-ns="jumpstart" style="--c:#2EE6A0">Jump-start</a><a href="/fidget.html" data-ns="fidget" style="--c:#FF4FA8">Fidget Lab</a><a href="/mind.html" data-ns="mind" style="--c:#2FC4FF">Mind Tricks</a><a href="/boredom.html" data-ns="boredom" style="--c:#FF7A1A">Boredom Type</a><a href="/illusions.html" data-ns="illusions" style="--c:#A98BFF">Illusions</a><a href="/quiz.html" data-ns="quiz" style="--c:#2EE6A0">Myth Check</a><a href="/challenge.html" data-ns="challenge" style="--c:#FF4FA8">Challenges</a><a href="/arcade.html" data-ns="arcade" style="--c:#2FC4FF">Arcade</a><a href="/roulette.html" data-ns="roulette" style="--c:#FF7A1A">Roulette</a><a href="/doodle.html" data-ns="doodle" style="--c:#2EE6A0">Doodle Pad</a><a href="/zoom.html" data-ns="zoom" style="--c:#A98BFF" data-unlock="3">The Zoom</a><a href="/trophies.html" data-ns="trophies" style="--c:#FF7A1A">Trophies</a><a href="/scores.html" data-ns="scores" style="--c:#2FC4FF">Scoreboard</a></nav>
+<div class="curtain" aria-hidden="true"><span id="ctitle"></span><small id="cquip"></small></div>
+<div class="toasts" aria-live="polite"></div>
+<main id="main" data-barba="wrapper">
+<div data-barba="container" data-barba-namespace="zoom">
+<a class="back" href="/">Back home</a>
+<section class="room">
+  <h1 tabindex="-1">The Zoom</h1>
+  <p class="sub reveal">Scroll, swipe, drag, or use the arrow keys. It never ends. Probably.</p>
+  <div class="panel reveal">
+    <div class="modes" role="group" aria-label="Zoom mode"><button class="btn" id="z-m-tun" aria-pressed="true">Tunnel</button><button class="btn ghost" id="z-m-sc" aria-pressed="false">Bigger Fish</button></div>
+    <div id="zstage" class="zstage" tabindex="0" aria-label="Endless zoom. Scroll, drag or press the up and down arrow keys to travel.">
+      <canvas id="zoom"></canvas>
+      <svg id="scale" viewBox="-160 -100 320 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true" hidden></svg>
+    </div>
+    <p class="stat" id="z-s-tun"><span><b id="z-d">0</b> layers deep</span><button class="btn ghost" id="z-auto">Pause drift</button></p>
+    <p class="stat" id="z-s-sc" hidden><span id="z-cap" aria-live="polite"></span></p>
+    <p class="note" id="z-note" hidden>There is always a bigger fish. Scroll or drag to zoom out and find out who is about to eat whom. Not a biology lesson.</p>
+  </div>
+</section>
+
+
+<nav class="pager" aria-label="More rooms"><a href="/doodle.html">&larr; Doodle Pad</a><a href="/">All rooms</a><a href="/jumpstart.html">Jump-start &rarr;</a></nav>
+</div>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

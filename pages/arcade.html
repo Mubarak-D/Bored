@@ -1,0 +1,25 @@
+<section class="room">
+  <h1 tabindex="-1">Arcade</h1>
+  <p class="sub reveal">Two quick games. One tests your memory, the other your aim.</p>
+  <div class="grid2">
+    <div class="panel reveal">
+      <h2>Simon says</h2>
+      <p class="note">Watch the pattern, then repeat it. It grows by one every round.</p>
+      <div class="simon" id="simon">
+        <button class="pad" data-i="0" aria-label="Pink pad"></button><button class="pad" data-i="1" aria-label="Blue pad"></button>
+        <button class="pad" data-i="2" aria-label="Green pad"></button><button class="pad" data-i="3" aria-label="Purple pad"></button>
+      </div>
+      <p class="stat"><span>Round <b id="sm-r">0</b></span><span>Best <b id="sm-b">0</b></span></p>
+      <p class="result" id="sm-msg" aria-live="polite">Press start.</p>
+      <button class="btn" id="sm-go">Start</button>
+    </div>
+    <div class="panel reveal">
+      <h2>Target dash</h2>
+      <p class="note">Twenty seconds. Click each target before it shrinks away.</p>
+      <div class="aim" id="aim"></div>
+      <p class="stat"><span>Hits <b id="aim-h">0</b></span><span>Time <b id="aim-t">20</b></span></p>
+      <p class="result" id="aim-msg" aria-live="polite">Press start.</p>
+      <button class="btn" id="aim-go">Start</button>
+    </div>
+  </div>
+</section>

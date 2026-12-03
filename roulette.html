@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roulette | BORED?</title>
+<meta name="description" content="Spin for a dare from fifty. Install some fun.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Roulette | BORED?">
+<meta property="og:description" content="Spin for a dare from fifty. Install some fun.">
+<meta property="og:site_name" content="BORED?">
+<meta property="og:image" content="https://mubarak-d.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="You're bored. Good. Eleven rooms, a boredom quiz and a meter that drops as you play.">
+<link rel="canonical" href="https://mubarak-d.github.io/roulette.html">
+<meta property="og:url" content="https://mubarak-d.github.io/roulette.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mubarak-d.github.io/og.png">
+<meta name="theme-color" content="#F6F0E2">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body data-ns="roulette">
+<a class="skip" href="#main">Skip to content</a>
+<noscript><p style="padding:5rem 1rem 0;text-align:center;font:700 1.2rem system-ui">BORED? needs JavaScript to play. Please turn it on, or read the text on each page.</p></noscript>
+<header class="hud">
+  <a class="logo" href="/" id="logo">BORED?</a>
+  <div class="meter" role="group" aria-label="Boredom meter. Play to lower it, idle and it creeps back up." title="Play to lower it. Idle and it creeps back up."><span>Boredom</span><b id="mv">100</b><i><u id="mbar"></u></i></div>
+  <button class="menu-btn snd" id="snd" aria-pressed="true">Sound</button>
+  <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Rooms</button>
+</header>
+<nav class="menu" id="menu" aria-label="Rooms" hidden><a href="/jumpstart.html" data-ns="jumpstart" style="--c:#2EE6A0">Jump-start</a><a href="/fidget.html" data-ns="fidget" style="--c:#FF4FA8">Fidget Lab</a><a href="/mind.html" data-ns="mind" style="--c:#2FC4FF">Mind Tricks</a><a href="/boredom.html" data-ns="boredom" style="--c:#FF7A1A">Boredom Type</a><a href="/illusions.html" data-ns="illusions" style="--c:#A98BFF">Illusions</a><a href="/quiz.html" data-ns="quiz" style="--c:#2EE6A0">Myth Check</a><a href="/challenge.html" data-ns="challenge" style="--c:#FF4FA8">Challenges</a><a href="/arcade.html" data-ns="arcade" style="--c:#2FC4FF">Arcade</a><a href="/roulette.html" data-ns="roulette" style="--c:#FF7A1A">Roulette</a><a href="/doodle.html" data-ns="doodle" style="--c:#2EE6A0">Doodle Pad</a><a href="/zoom.html" data-ns="zoom" style="--c:#A98BFF" data-unlock="3">The Zoom</a><a href="/trophies.html" data-ns="trophies" style="--c:#FF7A1A">Trophies</a><a href="/scores.html" data-ns="scores" style="--c:#2FC4FF">Scoreboard</a></nav>
+<div class="curtain" aria-hidden="true"><span id="ctitle"></span><small id="cquip"></small></div>
+<div class="toasts" aria-live="polite"></div>
+<main id="main" data-barba="wrapper">
+<div data-barba="container" data-barba-namespace="roulette">
+<a class="back" href="/">Back home</a>
+<section class="room">
+  <h1 tabindex="-1">Roulette</h1>
+  <p class="sub reveal">Spin for something to do. Offline. Right now.</p>
+  <div class="grid2">
+    <div class="panel reveal">
+      <h2>Dare reel</h2>
+      <div class="reel" id="reel">Spin me</div><p class="sr" id="reel-sr" aria-live="polite"></p>
+      <button class="btn" id="spin">Spin</button>
+    </div>
+    <div class="panel reveal">
+      <h2>Would you rather</h2>
+      <p class="note">The percentages are completely made up.</p>
+      <div id="wyr"></div>
+    </div>
+    <div class="panel reveal wide" id="install">
+      <h2>Install fun.exe</h2>
+      <p class="note">A totally honest progress bar. Do not poke it.</p>
+      <div class="loader" id="loader" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Install progress"><u id="loader-fill"></u><b id="loader-pct">0%</b></div>
+      <p class="result" id="loader-msg" aria-live="polite">Ready when you are.</p>
+      <button class="btn" id="loader-go">Install</button>
+    </div>
+  </div>
+</section>
+
+
+<nav class="pager" aria-label="More rooms"><a href="/arcade.html">&larr; Arcade</a><a href="/">All rooms</a><a href="/doodle.html">Doodle Pad &rarr;</a></nav>
+</div>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

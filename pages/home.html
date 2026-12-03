@@ -1,0 +1,58 @@
+<section class="hero">
+  <div class="stickers" aria-hidden="true"><i class="st s1"></i><i class="st s3"></i><i class="st s5"></i></div>
+  <h1 tabindex="-1">You're bored. <mark>Good.</mark></h1>
+  <p class="sub reveal" id="tagline">Eleven rooms, zero purpose. Pick a door and watch the number drop.</p>
+  <p class="meter-note reveal">The number up top is your boredom. Play to lower it. Leave and it creeps back up.</p>
+  <div class="btnrow reveal"><a class="btn" href="#doors">Pick a door</a><a class="btn ghost" id="surprise" href="/fidget.html">Surprise me</a></div>
+  <a class="daily reveal" id="daily" href="/mind.html"></a>
+</section>
+
+<div class="band b-sun edge-zig" id="doors">
+  <section class="doors" aria-label="Rooms"><!--DOORS--></section>
+</div>
+
+<div class="band b-lilac stripes edge-scallop">
+  <div class="duo">
+    <section class="how" aria-labelledby="how-h">
+      <h2 id="how-h">How to cure boredom in three moves</h2>
+      <ol class="steps">
+        <li class="reveal"><b>Pick a door.</b> Poke it, think about it, or race against it.</li>
+        <li class="reveal"><b>Collect trophies.</b> Over thirty, and some are hidden. Three of them open the bottomless Zoom.</li>
+        <li class="reveal"><b>Dare a friend.</b> Send your best score as a link and watch them try to beat it.</li>
+      </ol>
+    </section>
+    <aside class="fact panel reveal" aria-labelledby="fact-h">
+      <h2 id="fact-h">Boredom, explained</h2>
+      <p class="big" id="fact-text"></p>
+      <div class="btnrow"><button class="btn ghost" id="fact-next">Another one</button></div>
+    </aside>
+  </div>
+</div>
+
+<div class="band b-pink polka edge-zig">
+  <div class="corner">
+    <section class="peek" aria-labelledby="peek-h">
+      <h2 id="peek-h">Your corner</h2>
+      <ul class="shelf" id="shelf" role="list"></ul>
+      <div class="btnrow"><a class="btn" href="/trophies.html">All trophies</a><a class="btn ghost" href="/scores.html">Scoreboard</a><button class="btn ghost" id="mk-link">Copy my challenge link</button></div>
+    </section>
+    <details class="player panel" id="player">
+      <summary id="pl-h">Set your name</summary>
+      <p class="note">Your name goes on your scores. Add an email if you like. Both stay in this browser and nothing is sent anywhere.</p>
+      <form id="profile" class="pform" novalidate>
+        <label>Name<input id="p-name" class="field" maxlength="16" autocomplete="nickname"></label>
+        <label>Email (optional)<input id="p-email" class="field" type="email" maxlength="80" autocomplete="email"></label>
+        <button class="btn" type="submit">Save</button>
+      </form>
+      <p class="result" id="p-msg" aria-live="polite"></p>
+      <p class="type" id="p-type"></p>
+    </details>
+  </div>
+</div>
+
+<div class="band b-ink edge-scallop">
+  <footer class="foot">
+    <p>BORED? runs entirely in your browser. Your scores, name and email stay on this device.</p>
+    <button class="btn ghost" id="to-top">Back to top</button>
+  </footer>
+</div>

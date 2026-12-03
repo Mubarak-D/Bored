@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BORED? Mini games and a bored button for when you're bored</title>
+<meta name="description" content="A playful site for bored people: fidget toys, a boredom type quiz, optical illusions, a shuffled myth check, arcade games, a doodle pad and challenges you can send to friends.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BORED? Mini games and a bored button for when you're bored">
+<meta property="og:description" content="A playful site for bored people: fidget toys, a boredom type quiz, optical illusions, a shuffled myth check, arcade games, a doodle pad and challenges you can send to friends.">
+<meta property="og:site_name" content="BORED?">
+<meta property="og:image" content="https://mubarak-d.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="You're bored. Good. Eleven rooms, a boredom quiz and a meter that drops as you play.">
+<link rel="canonical" href="https://mubarak-d.github.io/">
+<meta property="og:url" content="https://mubarak-d.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mubarak-d.github.io/og.png">
+<meta name="theme-color" content="#F6F0E2">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body data-ns="home">
+<a class="skip" href="#main">Skip to content</a>
+<noscript><p style="padding:5rem 1rem 0;text-align:center;font:700 1.2rem system-ui">BORED? needs JavaScript to play. Please turn it on, or read the text on each page.</p></noscript>
+<header class="hud">
+  <a class="logo" href="/" id="logo">BORED?</a>
+  <div class="meter" role="group" aria-label="Boredom meter. Play to lower it, idle and it creeps back up." title="Play to lower it. Idle and it creeps back up."><span>Boredom</span><b id="mv">100</b><i><u id="mbar"></u></i></div>
+  <button class="menu-btn snd" id="snd" aria-pressed="true">Sound</button>
+  <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Rooms</button>
+</header>
+<nav class="menu" id="menu" aria-label="Rooms" hidden><a href="/jumpstart.html" data-ns="jumpstart" style="--c:#2EE6A0">Jump-start</a><a href="/fidget.html" data-ns="fidget" style="--c:#FF4FA8">Fidget Lab</a><a href="/mind.html" data-ns="mind" style="--c:#2FC4FF">Mind Tricks</a><a href="/boredom.html" data-ns="boredom" style="--c:#FF7A1A">Boredom Type</a><a href="/illusions.html" data-ns="illusions" style="--c:#A98BFF">Illusions</a><a href="/quiz.html" data-ns="quiz" style="--c:#2EE6A0">Myth Check</a><a href="/challenge.html" data-ns="challenge" style="--c:#FF4FA8">Challenges</a><a href="/arcade.html" data-ns="arcade" style="--c:#2FC4FF">Arcade</a><a href="/roulette.html" data-ns="roulette" style="--c:#FF7A1A">Roulette</a><a href="/doodle.html" data-ns="doodle" style="--c:#2EE6A0">Doodle Pad</a><a href="/zoom.html" data-ns="zoom" style="--c:#A98BFF" data-unlock="3">The Zoom</a><a href="/trophies.html" data-ns="trophies" style="--c:#FF7A1A">Trophies</a><a href="/scores.html" data-ns="scores" style="--c:#2FC4FF">Scoreboard</a></nav>
+<div class="curtain" aria-hidden="true"><span id="ctitle"></span><small id="cquip"></small></div>
+<div class="toasts" aria-live="polite"></div>
+<main id="main" data-barba="wrapper">
+<div data-barba="container" data-barba-namespace="home">
+
+<section class="hero">
+  <div class="stickers" aria-hidden="true"><i class="st s1"></i><i class="st s3"></i><i class="st s5"></i></div>
+  <h1 tabindex="-1">You're bored. <mark>Good.</mark></h1>
+  <p class="sub reveal" id="tagline">Eleven rooms, zero purpose. Pick a door and watch the number drop.</p>
+  <p class="meter-note reveal">The number up top is your boredom. Play to lower it. Leave and it creeps back up.</p>
+  <div class="btnrow reveal"><a class="btn" href="#doors">Pick a door</a><a class="btn ghost" id="surprise" href="/fidget.html">Surprise me</a></div>
+  <a class="daily reveal" id="daily" href="/mind.html"></a>
+</section>
+
+<div class="band b-sun edge-zig" id="doors">
+  <section class="doors" aria-label="Rooms"><a class="door reveal" style="--c:#2EE6A0;--span:12" href="/jumpstart.html" data-magnet data-ns="jumpstart">
+  <span class="chip">Reset</span><h2>Jump-start</h2><p>A two minute reset: move, breathe, look, get curious, make a tiny plan. With the honest research behind it.</p>
+</a>
+<a class="door reveal" style="--c:#FF4FA8;--span:6" href="/fidget.html" data-magnet data-ns="fidget">
+  <span class="chip">Poke</span><h2>Fidget Lab</h2><p>Pop a sheet of bubbles, spray gravity, fling blobs around.</p>
+</a>
+<a class="door reveal" style="--c:#2FC4FF;--span:3" href="/mind.html" data-magnet data-ns="mind">
+  <span class="chip">Think</span><h2>Mind Tricks</h2><p>Your brain versus a color word.</p>
+</a>
+<a class="door reveal" style="--c:#FF7A1A;--span:3" href="/boredom.html" data-magnet data-ns="boredom">
+  <span class="chip">Think</span><h2>Boredom Type</h2><p>Ten questions to find out what kind of bored you are.</p>
+</a>
+<a class="door reveal" style="--c:#A98BFF;--span:3" href="/illusions.html" data-magnet data-ns="illusions">
+  <span class="chip">Think</span><h2>Illusions</h2><p>Four things your eyes get wrong.</p>
+</a>
+<a class="door reveal" style="--c:#2EE6A0;--span:3" href="/quiz.html" data-magnet data-ns="quiz">
+  <span class="chip">Think</span><h2>Myth Check</h2><p>Real or myth? 48 claims, ten at a time, always shuffled.</p>
+</a>
+<a class="door reveal" style="--c:#FF4FA8;--span:6" href="/challenge.html" data-magnet data-ns="challenge">
+  <span class="chip">Test</span><h2>Challenges</h2><p>Hold. React. Resist. Then do absolutely nothing.</p>
+</a>
+<a class="door reveal" style="--c:#2FC4FF;--span:5" href="/arcade.html" data-magnet data-ns="arcade">
+  <span class="chip">Play</span><h2>Arcade</h2><p>Simon says and a twenty second target dash.</p>
+</a>
+<a class="door reveal" style="--c:#FF7A1A;--span:3" href="/roulette.html" data-magnet data-ns="roulette">
+  <span class="chip">Play</span><h2>Roulette</h2><p>Spin for a dare from fifty. Install some fun.</p>
+</a>
+<a class="door reveal" style="--c:#2EE6A0;--span:4" href="/doodle.html" data-magnet data-ns="doodle">
+  <span class="chip">Make</span><h2>Doodle Pad</h2><p>A random prompt, a blank page, and no judging.</p>
+</a>
+<a class="door reveal" style="--c:#A98BFF;--span:12" href="/zoom.html" data-magnet data-ns="zoom" data-unlock="3">
+  <span class="chip">Poke</span><h2>The Zoom</h2><p>There is no bottom. Go and check.</p><span class="lock" hidden>Locked. Earn 3 trophies first.</span>
+</a></section>
+</div>
+
+<div class="band b-lilac stripes edge-scallop">
+  <div class="duo">
+    <section class="how" aria-labelledby="how-h">
+      <h2 id="how-h">How to cure boredom in three moves</h2>
+      <ol class="steps">
+        <li class="reveal"><b>Pick a door.</b> Poke it, think about it, or race against it.</li>
+        <li class="reveal"><b>Collect trophies.</b> Over thirty, and some are hidden. Three of them open the bottomless Zoom.</li>
+        <li class="reveal"><b>Dare a friend.</b> Send your best score as a link and watch them try to beat it.</li>
+      </ol>
+    </section>
+    <aside class="fact panel reveal" aria-labelledby="fact-h">
+      <h2 id="fact-h">Boredom, explained</h2>
+      <p class="big" id="fact-text"></p>
+      <div class="btnrow"><button class="btn ghost" id="fact-next">Another one</button></div>
+    </aside>
+  </div>
+</div>
+
+<div class="band b-pink polka edge-zig">
+  <div class="corner">
+    <section class="peek" aria-labelledby="peek-h">
+      <h2 id="peek-h">Your corner</h2>
+      <ul class="shelf" id="shelf" role="list"></ul>
+      <div class="btnrow"><a class="btn" href="/trophies.html">All trophies</a><a class="btn ghost" href="/scores.html">Scoreboard</a><button class="btn ghost" id="mk-link">Copy my challenge link</button></div>
+    </section>
+    <details class="player panel" id="player">
+      <summary id="pl-h">Set your name</summary>
+      <p class="note">Your name goes on your scores. Add an email if you like. Both stay in this browser and nothing is sent anywhere.</p>
+      <form id="profile" class="pform" novalidate>
+        <label>Name<input id="p-name" class="field" maxlength="16" autocomplete="nickname"></label>
+        <label>Email (optional)<input id="p-email" class="field" type="email" maxlength="80" autocomplete="email"></label>
+        <button class="btn" type="submit">Save</button>
+      </form>
+      <p class="result" id="p-msg" aria-live="polite"></p>
+      <p class="type" id="p-type"></p>
+    </details>
+  </div>
+</div>
+
+<div class="band b-ink edge-scallop">
+  <footer class="foot">
+    <p>BORED? runs entirely in your browser. Your scores, name and email stay on this device.</p>
+    <button class="btn ghost" id="to-top">Back to top</button>
+  </footer>
+</div>
+
+
+
+</div>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

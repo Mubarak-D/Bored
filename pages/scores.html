@@ -1,0 +1,15 @@
+<section class="room">
+  <h1 tabindex="-1">Scoreboard</h1>
+  <p class="sub reveal">Your best runs live here, saved on this device. Boredom index so far: <b id="total">0</b>.</p>
+  <section class="player panel reveal" aria-labelledby="pl-h">
+    <h2 id="pl-h">Your profile</h2>
+    <p class="note">Your name goes on your scores. Add an email if you like. Both are saved only in this browser, and nothing is sent anywhere.</p>
+    <form id="profile" class="pform" novalidate>
+      <label>Name<input id="p-name" class="field" maxlength="16" autocomplete="nickname"></label>
+      <label>Email (optional)<input id="p-email" class="field" type="email" maxlength="80" autocomplete="email"></label>
+      <button class="btn" type="submit">Save</button>
+    </form>
+    <p class="result" id="p-msg" aria-live="polite"></p>
+  </section>
+  <div class="grid2" id="boards"></div>
+</section>

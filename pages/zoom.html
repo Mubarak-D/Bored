@@ -1,0 +1,14 @@
+<section class="room">
+  <h1 tabindex="-1">The Zoom</h1>
+  <p class="sub reveal">Scroll, swipe, drag, or use the arrow keys. It never ends. Probably.</p>
+  <div class="panel reveal">
+    <div class="modes" role="group" aria-label="Zoom mode"><button class="btn" id="z-m-tun" aria-pressed="true">Tunnel</button><button class="btn ghost" id="z-m-sc" aria-pressed="false">Bigger Fish</button></div>
+    <div id="zstage" class="zstage" tabindex="0" aria-label="Endless zoom. Scroll, drag or press the up and down arrow keys to travel.">
+      <canvas id="zoom"></canvas>
+      <svg id="scale" viewBox="-160 -100 320 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true" hidden></svg>
+    </div>
+    <p class="stat" id="z-s-tun"><span><b id="z-d">0</b> layers deep</span><button class="btn ghost" id="z-auto">Pause drift</button></p>
+    <p class="stat" id="z-s-sc" hidden><span id="z-cap" aria-live="polite"></span></p>
+    <p class="note" id="z-note" hidden>There is always a bigger fish. Scroll or drag to zoom out and find out who is about to eat whom. Not a biology lesson.</p>
+  </div>
+</section>

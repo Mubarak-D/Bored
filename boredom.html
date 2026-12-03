@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boredom Type | BORED?</title>
+<meta name="description" content="Ten questions to find out what kind of bored you are.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Boredom Type | BORED?">
+<meta property="og:description" content="Ten questions to find out what kind of bored you are.">
+<meta property="og:site_name" content="BORED?">
+<meta property="og:image" content="https://mubarak-d.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="You're bored. Good. Eleven rooms, a boredom quiz and a meter that drops as you play.">
+<link rel="canonical" href="https://mubarak-d.github.io/boredom.html">
+<meta property="og:url" content="https://mubarak-d.github.io/boredom.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mubarak-d.github.io/og.png">
+<meta name="theme-color" content="#F6F0E2">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body data-ns="boredom">
+<a class="skip" href="#main">Skip to content</a>
+<noscript><p style="padding:5rem 1rem 0;text-align:center;font:700 1.2rem system-ui">BORED? needs JavaScript to play. Please turn it on, or read the text on each page.</p></noscript>
+<header class="hud">
+  <a class="logo" href="/" id="logo">BORED?</a>
+  <div class="meter" role="group" aria-label="Boredom meter. Play to lower it, idle and it creeps back up." title="Play to lower it. Idle and it creeps back up."><span>Boredom</span><b id="mv">100</b><i><u id="mbar"></u></i></div>
+  <button class="menu-btn snd" id="snd" aria-pressed="true">Sound</button>
+  <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Rooms</button>
+</header>
+<nav class="menu" id="menu" aria-label="Rooms" hidden><a href="/jumpstart.html" data-ns="jumpstart" style="--c:#2EE6A0">Jump-start</a><a href="/fidget.html" data-ns="fidget" style="--c:#FF4FA8">Fidget Lab</a><a href="/mind.html" data-ns="mind" style="--c:#2FC4FF">Mind Tricks</a><a href="/boredom.html" data-ns="boredom" style="--c:#FF7A1A">Boredom Type</a><a href="/illusions.html" data-ns="illusions" style="--c:#A98BFF">Illusions</a><a href="/quiz.html" data-ns="quiz" style="--c:#2EE6A0">Myth Check</a><a href="/challenge.html" data-ns="challenge" style="--c:#FF4FA8">Challenges</a><a href="/arcade.html" data-ns="arcade" style="--c:#2FC4FF">Arcade</a><a href="/roulette.html" data-ns="roulette" style="--c:#FF7A1A">Roulette</a><a href="/doodle.html" data-ns="doodle" style="--c:#2EE6A0">Doodle Pad</a><a href="/zoom.html" data-ns="zoom" style="--c:#A98BFF" data-unlock="3">The Zoom</a><a href="/trophies.html" data-ns="trophies" style="--c:#FF7A1A">Trophies</a><a href="/scores.html" data-ns="scores" style="--c:#2FC4FF">Scoreboard</a></nav>
+<div class="curtain" aria-hidden="true"><span id="ctitle"></span><small id="cquip"></small></div>
+<div class="toasts" aria-live="polite"></div>
+<main id="main" data-barba="wrapper">
+<div data-barba="container" data-barba-namespace="boredom">
+<a class="back" href="/">Back home</a>
+<section class="room">
+  <h1 tabindex="-1">Boredom Type</h1>
+  <p class="sub reveal">Ten quick questions to find out what kind of bored you are, and what to do about it.</p>
+  <div class="panel reveal quiz" id="bq">
+    <p class="stat"><span>Question <b id="bq-n">1</b> of <b id="bq-t">10</b></span></p>
+    <p class="big" id="bq-q"></p>
+    <div class="opts" id="bq-opts"></div>
+  </div>
+  <div class="panel reveal result-card" id="bq-res" hidden></div>
+</section>
+
+<section class="about"><h2>The five boredom types</h2><dl><dt>The Cozy Drifter</dt><dd>Calm, relaxed, and happy to float. Your boredom is gentle and low-key, more like a lazy cloud than a storm. Try nudging your curiosity with something small and surprising, and see if it sparks a little fun.</dd><dt>The Maybe Machine</dt><dd>You want to play, you just cannot pick. Your mind is open to fun but gets stuck at the choosing stage. Let a little randomness decide for you, and trust that any decent option beats an endless search.</dd><dt>The Novelty Hunter</dt><dd>Always scanning for something shinier. You boredom-proof yourself by hunting for new things, and your curiosity is a real strength. Give that energy a playground full of variety, then commit to one thing for a few minutes before moving on.</dd><dt>The Restless Rocket</dt><dd>Too much energy, nowhere to put it. Your boredom is high energy and a bit prickly, like a spring pushing to pop. Burn it off with fast, physical, hands-on stuff, and be kind to yourself while it passes.</dd><dt>The Flat Battery</dt><dd>Low spark, low pressure, small steps only. Everything feels a bit gray right now, and that is okay. Start with something tiny and easy to finish, because small wins can slowly bring the color back.</dd></dl></section>
+<nav class="pager" aria-label="More rooms"><a href="/mind.html">&larr; Mind Tricks</a><a href="/">All rooms</a><a href="/illusions.html">Illusions &rarr;</a></nav>
+</div>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

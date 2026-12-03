@@ -1,0 +1,28 @@
+<section class="room">
+  <h1 tabindex="-1">Illusions</h1>
+  <p class="sub reveal">Look closely, make your call, and find out if your eyes can be trusted.</p>
+  <p class="scorebar reveal"><span>Answered <b id="il-done">0</b> of 4</span><span>Correct <b id="il-score">0</b></span><button class="btn ghost" id="il-again" hidden>Try again</button></p>
+  <div class="grid2">
+    <div class="panel reveal" data-key="ml" data-ans="same" data-why="Both lines are exactly the same length. The arrow fins fool your eyes.">
+      <h2>Which line is longer?</h2><div class="stage" id="ml" role="img" aria-label="Two horizontal lines, one above the other, with arrow-shaped ends"></div>
+      <div class="btnrow"><button class="btn alt" data-choice="top">Top</button><button class="btn alt" data-choice="bottom">Bottom</button><button class="btn alt" data-choice="same">Same</button></div>
+      <p class="verdict" hidden></p>
+    </div>
+    <div class="panel reveal" data-key="eb" data-ans="same" data-why="Both middle circles are identical. Big neighbors make a circle look smaller.">
+      <h2>Which middle circle is bigger?</h2><div class="stage" id="eb" role="img" aria-label="Two orange circles, the left ringed by large circles and the right by small circles"></div>
+      <div class="btnrow"><button class="btn alt" data-choice="left">Left</button><button class="btn alt" data-choice="right">Right</button><button class="btn alt" data-choice="same">Same</button></div>
+      <p class="verdict" hidden></p>
+    </div>
+    <div class="panel reveal" data-key="cw" data-ans="straight" data-why="Every line is perfectly level. The offset tiles make them look slanted.">
+      <h2>Are these lines slanted?</h2><div class="stage" id="cw" role="img" aria-label="Rows of black and white tiles, every other row shifted sideways"></div>
+      <div class="btnrow"><button class="btn alt" data-choice="slanted">Slanted</button><button class="btn alt" data-choice="straight">Straight</button></div>
+      <label class="slide">Straighten the tiles <input type="range" id="cw-r" min="0" max="40" value="20"></label>
+      <p class="verdict" hidden></p>
+    </div>
+    <div class="panel reveal" data-key="hg" data-ans="no" data-why="There are no gray dots. Your eyes invent them where the white lines cross.">
+      <h2>Are there gray dots in the white gaps?</h2><div class="stage" id="hg" role="img" aria-label="A five by five grid of black squares separated by white lines"></div>
+      <div class="btnrow"><button class="btn alt" data-choice="yes">Yes</button><button class="btn alt" data-choice="no">No</button></div>
+      <p class="verdict" hidden></p>
+    </div>
+  </div>
+</section>

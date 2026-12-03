@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Illusions | BORED?</title>
+<meta name="description" content="Four things your eyes get wrong.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Illusions | BORED?">
+<meta property="og:description" content="Four things your eyes get wrong.">
+<meta property="og:site_name" content="BORED?">
+<meta property="og:image" content="https://mubarak-d.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="You're bored. Good. Eleven rooms, a boredom quiz and a meter that drops as you play.">
+<link rel="canonical" href="https://mubarak-d.github.io/illusions.html">
+<meta property="og:url" content="https://mubarak-d.github.io/illusions.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mubarak-d.github.io/og.png">
+<meta name="theme-color" content="#F6F0E2">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body data-ns="illusions">
+<a class="skip" href="#main">Skip to content</a>
+<noscript><p style="padding:5rem 1rem 0;text-align:center;font:700 1.2rem system-ui">BORED? needs JavaScript to play. Please turn it on, or read the text on each page.</p></noscript>
+<header class="hud">
+  <a class="logo" href="/" id="logo">BORED?</a>
+  <div class="meter" role="group" aria-label="Boredom meter. Play to lower it, idle and it creeps back up." title="Play to lower it. Idle and it creeps back up."><span>Boredom</span><b id="mv">100</b><i><u id="mbar"></u></i></div>
+  <button class="menu-btn snd" id="snd" aria-pressed="true">Sound</button>
+  <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Rooms</button>
+</header>
+<nav class="menu" id="menu" aria-label="Rooms" hidden><a href="/jumpstart.html" data-ns="jumpstart" style="--c:#2EE6A0">Jump-start</a><a href="/fidget.html" data-ns="fidget" style="--c:#FF4FA8">Fidget Lab</a><a href="/mind.html" data-ns="mind" style="--c:#2FC4FF">Mind Tricks</a><a href="/boredom.html" data-ns="boredom" style="--c:#FF7A1A">Boredom Type</a><a href="/illusions.html" data-ns="illusions" style="--c:#A98BFF">Illusions</a><a href="/quiz.html" data-ns="quiz" style="--c:#2EE6A0">Myth Check</a><a href="/challenge.html" data-ns="challenge" style="--c:#FF4FA8">Challenges</a><a href="/arcade.html" data-ns="arcade" style="--c:#2FC4FF">Arcade</a><a href="/roulette.html" data-ns="roulette" style="--c:#FF7A1A">Roulette</a><a href="/doodle.html" data-ns="doodle" style="--c:#2EE6A0">Doodle Pad</a><a href="/zoom.html" data-ns="zoom" style="--c:#A98BFF" data-unlock="3">The Zoom</a><a href="/trophies.html" data-ns="trophies" style="--c:#FF7A1A">Trophies</a><a href="/scores.html" data-ns="scores" style="--c:#2FC4FF">Scoreboard</a></nav>
+<div class="curtain" aria-hidden="true"><span id="ctitle"></span><small id="cquip"></small></div>
+<div class="toasts" aria-live="polite"></div>
+<main id="main" data-barba="wrapper">
+<div data-barba="container" data-barba-namespace="illusions">
+<a class="back" href="/">Back home</a>
+<section class="room">
+  <h1 tabindex="-1">Illusions</h1>
+  <p class="sub reveal">Look closely, make your call, and find out if your eyes can be trusted.</p>
+  <p class="scorebar reveal"><span>Answered <b id="il-done">0</b> of 4</span><span>Correct <b id="il-score">0</b></span><button class="btn ghost" id="il-again" hidden>Try again</button></p>
+  <div class="grid2">
+    <div class="panel reveal" data-key="ml" data-ans="same" data-why="Both lines are exactly the same length. The arrow fins fool your eyes.">
+      <h2>Which line is longer?</h2><div class="stage" id="ml" role="img" aria-label="Two horizontal lines, one above the other, with arrow-shaped ends"></div>
+      <div class="btnrow"><button class="btn alt" data-choice="top">Top</button><button class="btn alt" data-choice="bottom">Bottom</button><button class="btn alt" data-choice="same">Same</button></div>
+      <p class="verdict" hidden></p>
+    </div>
+    <div class="panel reveal" data-key="eb" data-ans="same" data-why="Both middle circles are identical. Big neighbors make a circle look smaller.">
+      <h2>Which middle circle is bigger?</h2><div class="stage" id="eb" role="img" aria-label="Two orange circles, the left ringed by large circles and the right by small circles"></div>
+      <div class="btnrow"><button class="btn alt" data-choice="left">Left</button><button class="btn alt" data-choice="right">Right</button><button class="btn alt" data-choice="same">Same</button></div>
+      <p class="verdict" hidden></p>
+    </div>
+    <div class="panel reveal" data-key="cw" data-ans="straight" data-why="Every line is perfectly level. The offset tiles make them look slanted.">
+      <h2>Are these lines slanted?</h2><div class="stage" id="cw" role="img" aria-label="Rows of black and white tiles, every other row shifted sideways"></div>
+      <div class="btnrow"><button class="btn alt" data-choice="slanted">Slanted</button><button class="btn alt" data-choice="straight">Straight</button></div>
+      <label class="slide">Straighten the tiles <input type="range" id="cw-r" min="0" max="40" value="20"></label>
+      <p class="verdict" hidden></p>
+    </div>
+    <div class="panel reveal" data-key="hg" data-ans="no" data-why="There are no gray dots. Your eyes invent them where the white lines cross.">
+      <h2>Are there gray dots in the white gaps?</h2><div class="stage" id="hg" role="img" aria-label="A five by five grid of black squares separated by white lines"></div>
+      <div class="btnrow"><button class="btn alt" data-choice="yes">Yes</button><button class="btn alt" data-choice="no">No</button></div>
+      <p class="verdict" hidden></p>
+    </div>
+  </div>
+</section>
+
+
+<nav class="pager" aria-label="More rooms"><a href="/boredom.html">&larr; Boredom Type</a><a href="/">All rooms</a><a href="/quiz.html">Myth Check &rarr;</a></nav>
+</div>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

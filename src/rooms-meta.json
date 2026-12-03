@@ -1,0 +1,58 @@
+{
+ "home": {
+  "title": "Bored?",
+  "color": "#F6F0E2"
+ },
+ "trophies": {
+  "title": "Trophies",
+  "color": "#FF7A1A"
+ },
+ "scores": {
+  "title": "Scoreboard",
+  "color": "#2FC4FF"
+ },
+ "jumpstart": {
+  "title": "Jump-start",
+  "color": "#2EE6A0"
+ },
+ "fidget": {
+  "title": "Fidget Lab",
+  "color": "#FF4FA8"
+ },
+ "mind": {
+  "title": "Mind Tricks",
+  "color": "#2FC4FF"
+ },
+ "boredom": {
+  "title": "Boredom Type",
+  "color": "#FF7A1A"
+ },
+ "illusions": {
+  "title": "Illusions",
+  "color": "#A98BFF"
+ },
+ "quiz": {
+  "title": "Myth Check",
+  "color": "#2EE6A0"
+ },
+ "challenge": {
+  "title": "Challenges",
+  "color": "#FF4FA8"
+ },
+ "arcade": {
+  "title": "Arcade",
+  "color": "#2FC4FF"
+ },
+ "roulette": {
+  "title": "Roulette",
+  "color": "#FF7A1A"
+ },
+ "doodle": {
+  "title": "Doodle Pad",
+  "color": "#2EE6A0"
+ },
+ "zoom": {
+  "title": "The Zoom",
+  "color": "#A98BFF"
+ }
+}
